@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
-import { NAV } from '../data'
-import { Link } from '../router'
-import { useStore } from '../store'
+import { NAV } from './data'
+import { Link } from './router'
+import { useStore } from './store'
 import { Icon } from './Icon'
 
 export function Header({ path }: { path: string }) {
