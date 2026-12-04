@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Icon } from '.Icon'
+import { Icon } from './Icon'
 import { useCopy } from './Toast'
 import { FONT_PAIRS, PALETTES } from './data'
 import { contrast, isLight, parseHex, toCmyk } from './lib'
