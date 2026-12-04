@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react'
-import { copyText } from '../lib'
+import { copyText } from './lib'
 import { Icon } from './Icon'
 
 /** Копирование в буфер + красивый тост. Вставьте {toast} в разметку страницы. */
