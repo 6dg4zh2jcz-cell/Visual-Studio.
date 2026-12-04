@@ -1,6 +1,6 @@
-import { Icon } from '../components/Icon'
-import { Link } from '../router'
-import { useStore } from '../store'
+import { Icon } from './Icon'
+import { Link } from './router'
+import { useStore } from './store'
 
 export default function Home() {
   const { ideas, articles, favs } = useStore()
