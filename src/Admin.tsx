@@ -1,8 +1,8 @@
 import { useState, type FormEvent, type ReactNode } from 'react'
-import { Icon } from '../components/Icon'
-import { ACCENTS } from '../data'
-import { Link } from '../router'
-import { useStore } from '../store'
+import { Icon } from './components/Icon'
+import { ACCENTS } from './data'
+import { Link } from './router'
+import { useStore } from './store'
 
 function Field({ label, children }: { label: string; children: ReactNode }) {
   return (
