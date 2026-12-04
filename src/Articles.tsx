@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
-import { useStore } from '../store'
-import type { Article } from '../types'
+import { useStore } from './store'
+import type { Article } from './types'
 
 /** Тонкая полоса сверху: заполняется по мере прокрутки страницы. */
 function ReadingProgress({ watch }: { watch: unknown }) {
