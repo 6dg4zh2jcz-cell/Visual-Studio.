@@ -1,8 +1,8 @@
 import { useState } from 'react'
-import { Icon } from '../components/Icon'
-import { useCopy } from '../components/Toast'
-import { FONT_PAIRS, PALETTES } from '../data'
-import { contrast, isLight, parseHex, toCmyk } from '../lib'
+import { Icon } from '.Icon'
+import { useCopy } from './Toast'
+import { FONT_PAIRS, PALETTES } from './data'
+import { contrast, isLight, parseHex, toCmyk } from './lib'
 
 const H2 = ({ title, text }: { title: string; text: string }) => (
   <>
