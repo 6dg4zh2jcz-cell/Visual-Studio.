@@ -1,5 +1,5 @@
 import type { ComponentType } from 'react'
-import { Footer, Header } from './components/Layout'
+import { Footer, Header } from "./Layout";
 import Admin from './pages/Admin'
 import Articles from './pages/Articles'
 import Gallery from './pages/Gallery'
