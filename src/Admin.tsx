@@ -1,5 +1,5 @@
 import { useState, type FormEvent, type ReactNode } from 'react'
-import { Icon } from './components/Icon'
+import { Icon } from './Icon'
 import { ACCENTS } from './data'
 import { Link } from './router'
 import { useStore } from './store'
