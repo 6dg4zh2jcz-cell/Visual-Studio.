@@ -21,7 +21,7 @@ export function Header({ path }: { path: string }) {
           <span className="grid size-8 -rotate-6 place-items-center rounded-xl bg-brand text-white">
             <span className="size-2.5 rounded-full bg-lime" />
           </span>
-          Design<span className="text-brand">Hub</span>
+          Visual<span className="text-brand">Studio</span>
         </Link>
 
         <nav className="hidden gap-1 rounded-full bg-soft p-1 md:flex">
@@ -56,7 +56,7 @@ export function Header({ path }: { path: string }) {
 export function Footer() {
   return (
     <footer className="border-t border-line py-8 text-center text-sm text-mute">
-      DesignHub · данные сохраняются в вашем браузере (localStorage)
+      Visual Studio · данные сохраняются в вашем браузере (localStorage)
     </footer>
   )
 }
