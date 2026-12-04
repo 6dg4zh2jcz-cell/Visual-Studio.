@@ -1,10 +1,10 @@
 import type { ComponentType } from 'react'
 import { Footer, Header } from "./Layout";
 import Admin from "./Admin";
-import Articles from './pages/Articles'
-import Gallery from './pages/Gallery'
-import Home from './pages/Home'
-import Tools from './pages/Tools'
+import Articles from './Articles'
+import Gallery from './Gallery'
+import Home from './Home'
+import Tools from './Tools'
 import { usePath } from './router'
 import { StoreProvider } from './store'
 
