@@ -1,6 +1,6 @@
 import type { ComponentType } from 'react'
 import { Footer, Header } from "./Layout";
-import Admin from './pages/Admin'
+import Admin from "./Admin";
 import Articles from './pages/Articles'
 import Gallery from './pages/Gallery'
 import Home from './pages/Home'
