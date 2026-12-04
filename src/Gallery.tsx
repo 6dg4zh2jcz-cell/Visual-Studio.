@@ -1,9 +1,9 @@
 import { useEffect, useMemo, useState } from 'react'
-import { Icon } from '../components/Icon'
-import { useCopy } from '../components/Toast'
+import { Icon } from './components/Icon'
+import { useCopy } from './components/Toast'
 import { extractPalette, fallbackPalette } from '../lib'
-import { useStore } from '../store'
-import type { Idea } from '../types'
+import { useStore } from './store'
+import type { Idea } from './types'
 
 function Cover({ idea, className = '' }: { idea: Idea; className?: string }) {
   const [broken, setBroken] = useState(false)
