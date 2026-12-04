@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
-import { Icon } from './components/Icon'
-import { useCopy } from './components/Toast'
-import { extractPalette, fallbackPalette } from '../lib'
+import { Icon } from './Icon'
+import { useCopy } from './Toast'
+import { extractPalette, fallbackPalette } from './lib'
 import { useStore } from './store'
 import type { Idea } from './types'
 
